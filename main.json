@@ -2,15 +2,15 @@
  "schema": 1,
  "repo": "fgdorais/batteries-equational",
  "branch": "main",
- "sha": "0ff532ae3d87cf751f1af6c8d3fc891c1ef9e70b",
- "run": "https://github.com/fgdorais/batteries-equational/actions/runs/53263203761",
- "time": "2027-01-02T06:59:33+00:00",
+ "sha": "c552966ddf502e7c9e3a128cec69cf27bf721d2d",
+ "run": "https://github.com/fgdorais/batteries-equational/actions/runs/53319022218",
+ "time": "2027-01-02T15:42:02+00:00",
  "toolchain": "leanprover/lean4:v4.38.0-rc2",
  "packages": [
   {
    "name": "batteries",
    "url": "https://github.com/leanprover-community/batteries",
-   "rev": "28280b3eb6ba2d28c8075018bcf21a5bb6003b3d",
+   "rev": "dd9630be7ab3cc3439d8cafcf84eeccacff3ab90",
    "inputRev": "main",
    "subDir": null
   }
